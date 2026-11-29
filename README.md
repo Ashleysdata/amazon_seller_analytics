@@ -13,31 +13,31 @@ GitHub Actions runs the whole thing every morning, commits the new data, and ref
 ## Today's numbers
 
 <!-- KPI:START -->
-**Data through 2026-11-27** · last pipeline run 2026-11-28 21:47 UTC
+**Data through 2026-11-28** · last pipeline run 2026-11-29 21:49 UTC
 
 | Last 7 days | Value |
 |---|---|
-| Net sales | $38,998 (+1.7% vs prior 7 days) |
-| Orders | 1,114 |
-| ACoS (ad spend / ad sales) | 31.7% |
-| TACoS (ad spend / total sales) | 10.5% |
-| Contribution margin after ads | 31.6% |
+| Net sales | $39,874 (+2.4% vs prior 7 days) |
+| Orders | 1,153 |
+| ACoS (ad spend / ad sales) | 32.4% |
+| TACoS (ad spend / total sales) | 10.3% |
+| Contribution margin after ads | 31.7% |
 
 **Inventory alerts**
 
 | SKU | Product | On hand | Days of cover | Days until restock | Status |
 |---|---|---|---|---|---|
-| NBH-HM-001 | Linen Throw Pillow Covers (2 pk) | 0 | 0.0 | 6 | OUT OF STOCK |
+| NBH-HM-001 | Linen Throw Pillow Covers (2 pk) | 0 | 0.0 | 5 | OUT OF STOCK |
 
-**Campaigns losing money (last 30 days)** · 8 campaign(s) flagged to scale up
+**Campaigns losing money (last 30 days)** · 9 campaign(s) flagged to scale up
 
 | Campaign | ACoS | Break-even ACoS | Ad profit | Action |
 |---|---|---|---|---|
-| SP / NBH-KT-002 / Phrase | 81.2% | 41.0% | $-495 | Cut bids: losing money |
-| SP / NBH-KT-001 / Phrase | 64.6% | 43.2% | $-299 | Cut bids: losing money |
-| SP / NBH-PT-003 / Phrase | 61.1% | 47.1% | $-225 | Cut bids: losing money |
-| SP / NBH-HM-003 / Phrase | 50.4% | 41.8% | $-122 | Cut bids: losing money |
-| SP / NBH-KT-002 / Auto | 51.1% | 41.0% | $-116 | Cut bids: losing money |
+| SP / NBH-KT-002 / Phrase | 82.3% | 41.0% | $-508 | Cut bids: losing money |
+| SP / NBH-KT-001 / Phrase | 67.2% | 43.2% | $-322 | Cut bids: losing money |
+| SP / NBH-PT-003 / Phrase | 60.5% | 47.1% | $-222 | Cut bids: losing money |
+| SP / NBH-HM-003 / Phrase | 52.6% | 41.8% | $-147 | Cut bids: losing money |
+| SP / NBH-OF-001 / Auto | 47.4% | 39.0% | $-98 | Cut bids: losing money |
 <!-- KPI:END -->
 
 ![Dashboard](reports/dashboard.png)
