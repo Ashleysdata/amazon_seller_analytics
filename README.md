@@ -13,31 +13,32 @@ GitHub Actions runs the whole thing every morning, commits the new data, and ref
 ## Today's numbers
 
 <!-- KPI:START -->
-**Data through 2026-11-28** · last pipeline run 2026-11-29 21:49 UTC
+**Data through 2026-11-30** · last pipeline run 2026-12-01 04:46 UTC
 
 | Last 7 days | Value |
 |---|---|
-| Net sales | $39,874 (+2.4% vs prior 7 days) |
-| Orders | 1,153 |
-| ACoS (ad spend / ad sales) | 32.4% |
-| TACoS (ad spend / total sales) | 10.3% |
+| Net sales | $39,663 (+4.0% vs prior 7 days) |
+| Orders | 1,150 |
+| ACoS (ad spend / ad sales) | 32.2% |
+| TACoS (ad spend / total sales) | 10.2% |
 | Contribution margin after ads | 31.7% |
 
 **Inventory alerts**
 
 | SKU | Product | On hand | Days of cover | Days until restock | Status |
 |---|---|---|---|---|---|
-| NBH-HM-001 | Linen Throw Pillow Covers (2 pk) | 0 | 0.0 | 5 | OUT OF STOCK |
+| NBH-HM-001 | Linen Throw Pillow Covers (2 pk) | 0 | 0.0 | 3 | OUT OF STOCK |
+| NBH-KT-001 | Silicone Spatula Set (5 pc) | 227 | 8.6 | 9 | Stockout risk |
 
-**Campaigns losing money (last 30 days)** · 9 campaign(s) flagged to scale up
+**Campaigns losing money (last 30 days)** · 8 campaign(s) flagged to scale up
 
 | Campaign | ACoS | Break-even ACoS | Ad profit | Action |
 |---|---|---|---|---|
-| SP / NBH-KT-002 / Phrase | 82.3% | 41.0% | $-508 | Cut bids: losing money |
-| SP / NBH-KT-001 / Phrase | 67.2% | 43.2% | $-322 | Cut bids: losing money |
-| SP / NBH-PT-003 / Phrase | 60.5% | 47.1% | $-222 | Cut bids: losing money |
-| SP / NBH-HM-003 / Phrase | 52.6% | 41.8% | $-147 | Cut bids: losing money |
-| SP / NBH-OF-001 / Auto | 47.4% | 39.0% | $-98 | Cut bids: losing money |
+| SP / NBH-KT-002 / Phrase | 86.4% | 41.0% | $-545 | Cut bids: losing money |
+| SP / NBH-KT-001 / Phrase | 67.7% | 43.2% | $-343 | Cut bids: losing money |
+| SP / NBH-PT-003 / Phrase | 59.1% | 47.1% | $-208 | Cut bids: losing money |
+| SP / NBH-HM-003 / Phrase | 52.7% | 41.8% | $-153 | Cut bids: losing money |
+| SP / NBH-OF-001 / Auto | 48.0% | 39.0% | $-105 | Cut bids: losing money |
 <!-- KPI:END -->
 
 ![Dashboard](reports/dashboard.png)
