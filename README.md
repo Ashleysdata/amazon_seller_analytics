@@ -13,32 +13,32 @@ GitHub Actions runs the whole thing every morning, commits the new data, and ref
 ## Today's numbers
 
 <!-- KPI:START -->
-**Data through 2026-11-30** · last pipeline run 2026-12-01 04:46 UTC
+**Data through 2026-12-01** · last pipeline run 2026-12-02 12:31 UTC
 
 | Last 7 days | Value |
 |---|---|
-| Net sales | $39,663 (+4.0% vs prior 7 days) |
-| Orders | 1,150 |
-| ACoS (ad spend / ad sales) | 32.2% |
-| TACoS (ad spend / total sales) | 10.2% |
-| Contribution margin after ads | 31.7% |
+| Net sales | $38,923 (-2.0% vs prior 7 days) |
+| Orders | 1,122 |
+| ACoS (ad spend / ad sales) | 33.3% |
+| TACoS (ad spend / total sales) | 10.4% |
+| Contribution margin after ads | 31.5% |
 
 **Inventory alerts**
 
 | SKU | Product | On hand | Days of cover | Days until restock | Status |
 |---|---|---|---|---|---|
-| NBH-HM-001 | Linen Throw Pillow Covers (2 pk) | 0 | 0.0 | 3 | OUT OF STOCK |
-| NBH-KT-001 | Silicone Spatula Set (5 pc) | 227 | 8.6 | 9 | Stockout risk |
+| NBH-HM-001 | Linen Throw Pillow Covers (2 pk) | 0 | 0.0 | 2 | OUT OF STOCK |
+| NBH-KT-001 | Silicone Spatula Set (5 pc) | 197 | 7.5 | 8 | Stockout risk |
 
 **Campaigns losing money (last 30 days)** · 8 campaign(s) flagged to scale up
 
 | Campaign | ACoS | Break-even ACoS | Ad profit | Action |
 |---|---|---|---|---|
-| SP / NBH-KT-002 / Phrase | 86.4% | 41.0% | $-545 | Cut bids: losing money |
-| SP / NBH-KT-001 / Phrase | 67.7% | 43.2% | $-343 | Cut bids: losing money |
-| SP / NBH-PT-003 / Phrase | 59.1% | 47.1% | $-208 | Cut bids: losing money |
-| SP / NBH-HM-003 / Phrase | 52.7% | 41.8% | $-153 | Cut bids: losing money |
-| SP / NBH-OF-001 / Auto | 48.0% | 39.0% | $-105 | Cut bids: losing money |
+| SP / NBH-KT-002 / Phrase | 87.4% | 41.0% | $-556 | Cut bids: losing money |
+| SP / NBH-KT-001 / Phrase | 66.8% | 43.2% | $-335 | Cut bids: losing money |
+| SP / NBH-PT-003 / Phrase | 59.3% | 47.1% | $-208 | Cut bids: losing money |
+| SP / NBH-HM-003 / Phrase | 55.0% | 41.8% | $-183 | Cut bids: losing money |
+| SP / NBH-OF-001 / Auto | 48.9% | 39.0% | $-115 | Cut bids: losing money |
 <!-- KPI:END -->
 
 ![Dashboard](reports/dashboard.png)
