@@ -13,31 +13,31 @@ GitHub Actions runs the whole thing every morning, commits the new data, and ref
 ## Today's numbers
 
 <!-- KPI:START -->
-**Data through 2026-12-03** · last pipeline run 2026-12-04 22:03 UTC
+**Data through 2026-12-04** · last pipeline run 2026-12-05 21:56 UTC
 
 | Last 7 days | Value |
 |---|---|
-| Net sales | $39,136 (+0.6% vs prior 7 days) |
-| Orders | 1,157 |
-| ACoS (ad spend / ad sales) | 33.4% |
-| TACoS (ad spend / total sales) | 10.5% |
-| Contribution margin after ads | 31.4% |
+| Net sales | $39,288 (+0.7% vs prior 7 days) |
+| Orders | 1,161 |
+| ACoS (ad spend / ad sales) | 35.8% |
+| TACoS (ad spend / total sales) | 10.6% |
+| Contribution margin after ads | 31.5% |
 
 **Inventory alerts**
 
 | SKU | Product | On hand | Days of cover | Days until restock | Status |
 |---|---|---|---|---|---|
-| NBH-KT-001 | Silicone Spatula Set (5 pc) | 155 | 6.0 | 6 | Stockout risk |
+| NBH-KT-001 | Silicone Spatula Set (5 pc) | 112 | 4.2 | 5 | Stockout risk |
 
 **Campaigns losing money (last 30 days)** · 7 campaign(s) flagged to scale up
 
 | Campaign | ACoS | Break-even ACoS | Ad profit | Action |
 |---|---|---|---|---|
-| SP / NBH-KT-002 / Phrase | 83.1% | 41.0% | $-530 | Cut bids: losing money |
-| SP / NBH-KT-001 / Phrase | 66.1% | 43.2% | $-334 | Cut bids: losing money |
-| SP / NBH-PT-003 / Phrase | 58.8% | 47.1% | $-203 | Cut bids: losing money |
-| SP / NBH-HM-003 / Phrase | 56.9% | 41.8% | $-202 | Cut bids: losing money |
-| SP / NBH-OF-001 / Auto | 49.2% | 39.0% | $-118 | Cut bids: losing money |
+| SP / NBH-KT-002 / Phrase | 84.0% | 41.0% | $-529 | Cut bids: losing money |
+| SP / NBH-KT-001 / Phrase | 69.5% | 43.2% | $-367 | Cut bids: losing money |
+| SP / NBH-HM-003 / Phrase | 58.5% | 41.8% | $-217 | Cut bids: losing money |
+| SP / NBH-PT-003 / Phrase | 57.6% | 47.1% | $-188 | Cut bids: losing money |
+| SP / NBH-OF-001 / Auto | 50.3% | 39.0% | $-131 | Cut bids: losing money |
 <!-- KPI:END -->
 
 ![Dashboard](reports/dashboard.png)
