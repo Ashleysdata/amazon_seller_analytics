@@ -1,13 +1,13 @@
 as_of_date,sku,title,fulfillable_qty,inbound_qty,inbound_eta,avg_daily_units_28d,days_of_cover,days_until_restock,days_out_of_stock_all_time,est_lost_revenue_all_time,status
-2026-12-05,NBH-KT-001,Silicone Spatula Set (5 pc),85,968,2026-12-09,26.6,3.2,4,2,895.0,Stockout risk
-2026-12-05,NBH-HM-002,Under-Bed Storage Bags (3 pk),120,547,2026-12-12,14.3,8.4,7,3,991.0,Healthy
-2026-12-05,NBH-OF-001,Monitor Stand Riser with Drawer,155,599,2026-12-17,12.2,12.7,12,8,3485.0,Healthy
-2026-12-05,NBH-PT-001,Dog Lick Mat (2 pk),544,0,,35.8,15.2,10,15,6810.0,Healthy
-2026-12-05,NBH-PT-002,Cat Window Perch,211,0,,10.9,19.3,15,6,1804.0,Healthy
-2026-12-05,NBH-BT-001,Jade Facial Roller & Gua Sha Set,650,0,,28.2,23.0,10,14,5932.0,Healthy
-2026-12-05,NBH-BT-002,"Satin Pillowcase (Queen, 2 pk)",429,0,,18.5,23.2,12,0,0.0,Healthy
-2026-12-05,NBH-KT-003,Glass Meal Prep Containers (10 pk),547,0,,21.1,25.9,14,1,627.0,Healthy
-2026-12-05,NBH-HM-003,Motion Sensor Closet Lights (4 pk),796,0,,20.5,38.9,16,0,0.0,Healthy
-2026-12-05,NBH-HM-001,Linen Throw Pillow Covers (2 pk),887,0,,18.5,47.9,10,11,4490.0,Healthy
-2026-12-05,NBH-PT-003,Pet Hair Remover Roller,1146,0,,23.8,48.2,12,0,0.0,Healthy
-2026-12-05,NBH-KT-002,Bamboo Cutting Board (Large),751,0,,12.2,61.5,14,8,2761.0,Healthy
+2026-12-07,NBH-KT-001,Silicone Spatula Set (5 pc),16,968,2026-12-09,27.1,0.6,2,2,901.0,Stockout risk
+2026-12-07,NBH-HM-002,Under-Bed Storage Bags (3 pk),101,547,2026-12-12,13.6,7.4,5,3,989.0,Healthy
+2026-12-07,NBH-OF-001,Monitor Stand Riser with Drawer,126,599,2026-12-17,12.4,10.1,10,8,3498.0,Healthy
+2026-12-07,NBH-PT-001,Dog Lick Mat (2 pk),457,0,,36.3,12.6,10,15,6847.0,Healthy
+2026-12-07,NBH-PT-002,Cat Window Perch,190,0,,10.8,17.6,15,6,1807.0,Healthy
+2026-12-07,NBH-BT-001,Jade Facial Roller & Gua Sha Set,582,0,,28.6,20.4,10,14,5958.0,Healthy
+2026-12-07,NBH-BT-002,"Satin Pillowcase (Queen, 2 pk)",385,0,,18.8,20.5,12,0,0.0,Healthy
+2026-12-07,NBH-KT-003,Glass Meal Prep Containers (10 pk),503,0,,21.3,23.6,14,1,629.0,Healthy
+2026-12-07,NBH-HM-003,Motion Sensor Closet Lights (4 pk),762,0,,20.3,37.6,16,0,0.0,Healthy
+2026-12-07,NBH-HM-001,Linen Throw Pillow Covers (2 pk),838,0,,19.1,44.0,10,11,4517.0,Healthy
+2026-12-07,NBH-PT-003,Pet Hair Remover Roller,1107,0,,23.6,46.8,12,0,0.0,Healthy
+2026-12-07,NBH-KT-002,Bamboo Cutting Board (Large),717,0,,12.3,58.2,14,8,2777.0,Healthy
