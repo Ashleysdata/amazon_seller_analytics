@@ -13,31 +13,32 @@ GitHub Actions runs the whole thing every morning, commits the new data, and ref
 ## Today's numbers
 
 <!-- KPI:START -->
-**Data through 2026-12-07** · last pipeline run 2026-12-08 03:38 UTC
+**Data through 2026-12-08** · last pipeline run 2026-12-09 00:49 UTC
 
 | Last 7 days | Value |
 |---|---|
-| Net sales | $40,270 (+1.5% vs prior 7 days) |
-| Orders | 1,155 |
-| ACoS (ad spend / ad sales) | 34.4% |
-| TACoS (ad spend / total sales) | 10.5% |
-| Contribution margin after ads | 31.6% |
+| Net sales | $40,182 (+3.2% vs prior 7 days) |
+| Orders | 1,168 |
+| ACoS (ad spend / ad sales) | 35.4% |
+| TACoS (ad spend / total sales) | 10.6% |
+| Contribution margin after ads | 31.5% |
 
 **Inventory alerts**
 
 | SKU | Product | On hand | Days of cover | Days until restock | Status |
 |---|---|---|---|---|---|
-| NBH-KT-001 | Silicone Spatula Set (5 pc) | 16 | 0.6 | 2 | Stockout risk |
+| NBH-KT-001 | Silicone Spatula Set (5 pc) | 0 | 0.0 | 1 | OUT OF STOCK |
+| NBH-OF-001 | Monitor Stand Riser with Drawer | 109 | 8.6 | 9 | Stockout risk |
 
 **Campaigns losing money (last 30 days)** · 8 campaign(s) flagged to scale up
 
 | Campaign | ACoS | Break-even ACoS | Ad profit | Action |
 |---|---|---|---|---|
-| SP / NBH-KT-002 / Phrase | 82.8% | 41.0% | $-527 | Cut bids: losing money |
-| SP / NBH-KT-001 / Phrase | 68.2% | 43.2% | $-360 | Cut bids: losing money |
-| SP / NBH-HM-003 / Phrase | 59.6% | 41.8% | $-232 | Cut bids: losing money |
-| SP / NBH-PT-003 / Phrase | 57.0% | 47.1% | $-181 | Cut bids: losing money |
-| SP / NBH-OF-001 / Auto | 46.3% | 39.0% | $-94 | Cut bids: losing money |
+| SP / NBH-KT-002 / Phrase | 92.8% | 41.0% | $-591 | Cut bids: losing money |
+| SP / NBH-KT-001 / Phrase | 67.4% | 43.2% | $-353 | Cut bids: losing money |
+| SP / NBH-HM-003 / Phrase | 59.0% | 41.8% | $-223 | Cut bids: losing money |
+| SP / NBH-PT-003 / Phrase | 58.0% | 47.1% | $-196 | Cut bids: losing money |
+| SP / NBH-OF-001 / Auto | 49.8% | 39.0% | $-130 | Cut bids: losing money |
 <!-- KPI:END -->
 
 ![Dashboard](reports/dashboard.png)
