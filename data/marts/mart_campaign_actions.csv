@@ -1,25 +1,25 @@
 campaign_name,sku,title,targeting_type,impressions,clicks,spend_30d,ad_sales_30d,ctr,conversion_rate,acos,breakeven_acos,ad_profit_30d,recommendation
-SP / NBH-KT-002 / Phrase,NBH-KT-002,Bamboo Cutting Board (Large),Phrase,138397,564,1057.80,1139.62,0.0041,0.0674,0.9282,0.4099,-590.78,Cut bids: losing money
-SP / NBH-KT-001 / Phrase,NBH-KT-001,Silicone Spatula Set (5 pc),Phrase,216586,864,983.28,1459.27,0.004,0.0845,0.6738,0.4323,-352.56,Cut bids: losing money
-SP / NBH-HM-003 / Phrase,NBH-HM-003,Motion Sensor Closet Lights (4 pk),Phrase,198414,855,765.64,1297.41,0.0043,0.069,0.5901,0.418,-223.43,Cut bids: losing money
-SP / NBH-PT-003 / Phrase,NBH-PT-003,Pet Hair Remover Roller,Phrase,236325,981,1043.00,1799.25,0.0042,0.0765,0.5797,0.4707,-196.25,Cut bids: losing money
-SP / NBH-OF-001 / Auto,NBH-OF-001,Monitor Stand Riser with Drawer,Auto,108997,396,597.90,1199.70,0.0036,0.0758,0.4984,0.3899,-130.20,Cut bids: losing money
-SP / NBH-KT-002 / Auto,NBH-KT-002,Bamboo Cutting Board (Large),Auto,138257,511,602.94,1199.60,0.0037,0.0783,0.5026,0.4099,-111.34,Cut bids: losing money
-SP / NBH-BT-002 / Phrase,NBH-BT-002,"Satin Pillowcase (Queen, 2 pk)",Phrase,187682,755,594.01,1158.39,0.004,0.0808,0.5128,0.4393,-85.27,Cut bids: losing money
-SP / NBH-PT-002 / Phrase,NBH-PT-002,Cat Window Perch,Phrase,88575,388,519.01,1187.64,0.0044,0.0928,0.437,0.3893,-56.77,Cut bids: losing money
-SP / NBH-HM-002 / Phrase,NBH-HM-002,Under-Bed Storage Bags (3 pk),Phrase,117528,486,466.25,1063.62,0.0041,0.0782,0.4384,0.4106,-29.63,Cut bids: losing money
-SP / NBH-OF-001 / Exact,NBH-OF-001,Monitor Stand Riser with Drawer,Exact,107854,622,1462.35,3799.05,0.0058,0.1527,0.3849,0.3899,18.70,Hold
-SP / NBH-HM-001 / Exact,NBH-HM-001,Linen Throw Pillow Covers (2 pk),Exact,115083,672,1010.11,2424.03,0.0058,0.1443,0.4167,0.4518,85.02,Hold
-SP / NBH-BT-001 / Phrase,NBH-BT-001,Jade Facial Roller & Gua Sha Set,Phrase,245869,1025,621.71,1631.04,0.0042,0.0937,0.3812,0.4468,106.93,Hold
-SP / NBH-HM-001 / Auto,NBH-HM-001,Linen Throw Pillow Covers (2 pk),Auto,115150,442,437.31,1249.50,0.0038,0.1131,0.35,0.4518,127.19,Hold
-SP / NBH-KT-001 / Exact,NBH-KT-001,Silicone Spatula Set (5 pc),Exact,217013,1268,1364.02,3758.12,0.0058,0.1483,0.363,0.4323,260.30,Hold
-SP / NBH-BT-002 / Auto,NBH-BT-002,"Satin Pillowcase (Queen, 2 pk)",Auto,187775,616,326.15,1348.29,0.0033,0.1153,0.2419,0.4393,265.99,Scale: raise bids
-SP / NBH-PT-003 / Auto,NBH-PT-003,Pet Hair Remover Roller,Auto,236691,851,597.39,2015.16,0.0036,0.0987,0.2964,0.4707,350.97,Hold
-SP / NBH-PT-002 / Exact,NBH-PT-002,Cat Window Perch,Exact,89023,530,663.05,2672.19,0.006,0.1528,0.2481,0.3893,376.99,Hold
-SP / NBH-PT-001 / Auto,NBH-PT-001,Dog Lick Mat (2 pk),Auto,277176,947,325.82,1708.86,0.0034,0.1204,0.1907,0.4364,419.74,Scale: raise bids
-SP / NBH-HM-003 / Auto,NBH-HM-003,Motion Sensor Closet Lights (4 pk),Auto,197603,665,387.52,1935.12,0.0034,0.1323,0.2003,0.418,421.20,Scale: raise bids
-SP / NBH-KT-003 / Auto,NBH-KT-003,Glass Meal Prep Containers (10 pk),Auto,177170,628,478.30,2344.33,0.0035,0.1067,0.204,0.4013,462.38,Scale: raise bids
-SP / NBH-PT-001 / Exact,NBH-PT-001,Dog Lick Mat (2 pk),Exact,276346,1707,911.28,3507.66,0.0062,0.1371,0.2598,0.4364,619.08,Scale: raise bids
-SP / NBH-BT-001 / Exact,NBH-BT-001,Jade Facial Roller & Gua Sha Set,Exact,246824,1434,827.27,3364.02,0.0058,0.1381,0.2459,0.4468,675.55,Scale: raise bids
-SP / NBH-HM-002 / Exact,NBH-HM-002,Under-Bed Storage Bags (3 pk),Exact,117862,709,652.80,3302.82,0.006,0.1664,0.1976,0.4106,703.02,Scale: raise bids
-SP / NBH-KT-003 / Exact,NBH-KT-003,Glass Meal Prep Containers (10 pk),Exact,177697,1038,1157.80,5633.39,0.0058,0.1551,0.2055,0.4013,1102.64,Scale: raise bids
+SP / NBH-KT-002 / Phrase,NBH-KT-002,Bamboo Cutting Board (Large),Phrase,138678,563,1057.70,1109.63,0.0041,0.0657,0.9532,0.4099,-602.97,Cut bids: losing money
+SP / NBH-KT-001 / Phrase,NBH-KT-001,Silicone Spatula Set (5 pc),Phrase,217046,876,1002.03,1439.28,0.004,0.0822,0.6962,0.4323,-379.95,Cut bids: losing money
+SP / NBH-HM-003 / Phrase,NBH-HM-003,Motion Sensor Closet Lights (4 pk),Phrase,198805,828,738.94,1165.47,0.0042,0.064,0.634,0.418,-251.87,Cut bids: losing money
+SP / NBH-PT-003 / Phrase,NBH-PT-003,Pet Hair Remover Roller,Phrase,236815,980,1036.81,1799.25,0.0041,0.0765,0.5762,0.4707,-190.06,Cut bids: losing money
+SP / NBH-KT-002 / Auto,NBH-KT-002,Bamboo Cutting Board (Large),Auto,138582,503,591.79,1139.62,0.0036,0.0755,0.5193,0.4099,-124.77,Cut bids: losing money
+SP / NBH-OF-001 / Auto,NBH-OF-001,Monitor Stand Riser with Drawer,Auto,109124,398,605.53,1239.69,0.0036,0.0779,0.4885,0.3899,-122.24,Cut bids: losing money
+SP / NBH-BT-002 / Phrase,NBH-BT-002,"Satin Pillowcase (Queen, 2 pk)",Phrase,188178,759,592.96,1177.38,0.004,0.0817,0.5036,0.4393,-75.88,Cut bids: losing money
+SP / NBH-PT-002 / Phrase,NBH-PT-002,Cat Window Perch,Phrase,88845,392,522.81,1187.64,0.0044,0.0918,0.4402,0.3893,-60.57,Cut bids: losing money
+SP / NBH-HM-002 / Phrase,NBH-HM-002,Under-Bed Storage Bags (3 pk),Phrase,117830,482,462.98,1035.63,0.0041,0.0768,0.4471,0.4106,-37.85,Cut bids: losing money
+SP / NBH-HM-001 / Exact,NBH-HM-001,Linen Throw Pillow Covers (2 pk),Exact,115488,673,1012.18,2399.04,0.0058,0.1426,0.4219,0.4518,71.66,Hold
+SP / NBH-OF-001 / Exact,NBH-OF-001,Monitor Stand Riser with Drawer,Exact,108087,610,1430.43,3919.02,0.0056,0.1607,0.365,0.3899,97.39,Hold
+SP / NBH-BT-001 / Phrase,NBH-BT-001,Jade Facial Roller & Gua Sha Set,Phrase,246271,1027,616.92,1614.05,0.0042,0.0925,0.3822,0.4468,104.13,Hold
+SP / NBH-HM-001 / Auto,NBH-HM-001,Linen Throw Pillow Covers (2 pk),Auto,115395,443,441.81,1349.46,0.0038,0.1219,0.3274,0.4518,167.85,Hold
+SP / NBH-BT-002 / Auto,NBH-BT-002,"Satin Pillowcase (Queen, 2 pk)",Auto,188083,616,326.70,1272.33,0.0033,0.1088,0.2568,0.4393,232.08,Scale: raise bids
+SP / NBH-KT-001 / Exact,NBH-KT-001,Silicone Spatula Set (5 pc),Exact,217557,1263,1343.33,3658.17,0.0058,0.1449,0.3672,0.4323,237.79,Hold
+SP / NBH-PT-002 / Exact,NBH-PT-002,Cat Window Perch,Exact,89244,533,662.96,2606.21,0.006,0.1482,0.2544,0.3893,351.40,Hold
+SP / NBH-PT-003 / Auto,NBH-PT-003,Pet Hair Remover Roller,Auto,237176,838,590.35,2015.16,0.0035,0.1002,0.293,0.4707,358.01,Hold
+SP / NBH-HM-003 / Auto,NBH-HM-003,Motion Sensor Closet Lights (4 pk),Auto,197983,658,381.54,1957.11,0.0033,0.1353,0.195,0.418,436.37,Scale: raise bids
+SP / NBH-PT-001 / Auto,NBH-PT-001,Dog Lick Mat (2 pk),Auto,287333,971,335.07,1783.81,0.0034,0.1226,0.1878,0.4364,443.19,Scale: raise bids
+SP / NBH-KT-003 / Auto,NBH-KT-003,Glass Meal Prep Containers (10 pk),Auto,177602,630,482.98,2309.34,0.0035,0.1048,0.2091,0.4013,443.66,Scale: raise bids
+SP / NBH-PT-001 / Exact,NBH-PT-001,Dog Lick Mat (2 pk),Exact,286540,1775,942.93,3672.55,0.0062,0.138,0.2568,0.4364,659.37,Scale: raise bids
+SP / NBH-BT-001 / Exact,NBH-BT-001,Jade Facial Roller & Gua Sha Set,Exact,247376,1434,827.94,3364.02,0.0058,0.1381,0.2461,0.4468,674.88,Scale: raise bids
+SP / NBH-HM-002 / Exact,NBH-HM-002,Under-Bed Storage Bags (3 pk),Exact,117937,717,666.14,3414.78,0.0061,0.1702,0.1951,0.4106,735.64,Scale: raise bids
+SP / NBH-KT-003 / Exact,NBH-KT-003,Glass Meal Prep Containers (10 pk),Exact,178012,1030,1152.99,5563.41,0.0058,0.1544,0.2072,0.4013,1079.37,Scale: raise bids
