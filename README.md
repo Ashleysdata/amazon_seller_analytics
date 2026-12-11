@@ -13,31 +13,32 @@ GitHub Actions runs the whole thing every morning, commits the new data, and ref
 ## Today's numbers
 
 <!-- KPI:START -->
-**Data through 2026-12-09** · last pipeline run 2026-12-10 05:05 UTC
+**Data through 2026-12-10** · last pipeline run 2026-12-11 07:10 UTC
 
 | Last 7 days | Value |
 |---|---|
-| Net sales | $40,634 (+4.6% vs prior 7 days) |
-| Orders | 1,163 |
-| ACoS (ad spend / ad sales) | 34.8% |
-| TACoS (ad spend / total sales) | 10.6% |
+| Net sales | $40,647 (+3.9% vs prior 7 days) |
+| Orders | 1,166 |
+| ACoS (ad spend / ad sales) | 36.0% |
+| TACoS (ad spend / total sales) | 10.7% |
 | Contribution margin after ads | 31.5% |
 
 **Inventory alerts**
 
 | SKU | Product | On hand | Days of cover | Days until restock | Status |
 |---|---|---|---|---|---|
-| NBH-OF-001 | Monitor Stand Riser with Drawer | 89 | 6.9 | 8 | Stockout risk |
+| NBH-OF-001 | Monitor Stand Riser with Drawer | 76 | 5.8 | 7 | Stockout risk |
+| NBH-PT-002 | Cat Window Perch | 164 | 15.6 | 21 | Stockout risk |
 
 **Campaigns losing money (last 30 days)** · 8 campaign(s) flagged to scale up
 
 | Campaign | ACoS | Break-even ACoS | Ad profit | Action |
 |---|---|---|---|---|
-| SP / NBH-KT-002 / Phrase | 95.3% | 41.0% | $-603 | Cut bids: losing money |
-| SP / NBH-KT-001 / Phrase | 69.6% | 43.2% | $-380 | Cut bids: losing money |
-| SP / NBH-HM-003 / Phrase | 63.4% | 41.8% | $-252 | Cut bids: losing money |
-| SP / NBH-PT-003 / Phrase | 57.6% | 47.1% | $-190 | Cut bids: losing money |
-| SP / NBH-KT-002 / Auto | 51.9% | 41.0% | $-125 | Cut bids: losing money |
+| SP / NBH-KT-002 / Phrase | 95.5% | 41.0% | $-604 | Cut bids: losing money |
+| SP / NBH-KT-001 / Phrase | 72.2% | 43.2% | $-400 | Cut bids: losing money |
+| SP / NBH-HM-003 / Phrase | 62.9% | 41.8% | $-246 | Cut bids: losing money |
+| SP / NBH-PT-003 / Phrase | 58.9% | 47.1% | $-206 | Cut bids: losing money |
+| SP / NBH-OF-001 / Auto | 50.6% | 39.0% | $-140 | Cut bids: losing money |
 <!-- KPI:END -->
 
 ![Dashboard](reports/dashboard.png)
