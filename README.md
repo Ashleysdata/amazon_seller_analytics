@@ -13,32 +13,32 @@ GitHub Actions runs the whole thing every morning, commits the new data, and ref
 ## Today's numbers
 
 <!-- KPI:START -->
-**Data through 2026-12-12** · last pipeline run 2026-12-13 05:39 UTC
+**Data through 2026-12-13** · last pipeline run 2026-12-14 05:08 UTC
 
 | Last 7 days | Value |
 |---|---|
-| Net sales | $42,519 (+8.4% vs prior 7 days) |
-| Orders | 1,230 |
-| ACoS (ad spend / ad sales) | 33.6% |
-| TACoS (ad spend / total sales) | 10.3% |
+| Net sales | $42,214 (+5.7% vs prior 7 days) |
+| Orders | 1,236 |
+| ACoS (ad spend / ad sales) | 32.6% |
+| TACoS (ad spend / total sales) | 10.4% |
 | Contribution margin after ads | 31.8% |
 
 **Inventory alerts**
 
 | SKU | Product | On hand | Days of cover | Days until restock | Status |
 |---|---|---|---|---|---|
-| NBH-OF-001 | Monitor Stand Riser with Drawer | 46 | 3.4 | 5 | Stockout risk |
-| NBH-PT-002 | Cat Window Perch | 138 | 12.8 | 19 | Stockout risk |
+| NBH-OF-001 | Monitor Stand Riser with Drawer | 37 | 2.8 | 4 | Stockout risk |
+| NBH-PT-002 | Cat Window Perch | 128 | 11.8 | 18 | Stockout risk |
 
-**Campaigns losing money (last 30 days)** · 7 campaign(s) flagged to scale up
+**Campaigns losing money (last 30 days)** · 8 campaign(s) flagged to scale up
 
 | Campaign | ACoS | Break-even ACoS | Ad profit | Action |
 |---|---|---|---|---|
-| SP / NBH-KT-002 / Phrase | 89.2% | 41.0% | $-579 | Cut bids: losing money |
-| SP / NBH-KT-001 / Phrase | 73.2% | 43.2% | $-426 | Cut bids: losing money |
-| SP / NBH-HM-003 / Phrase | 65.9% | 41.8% | $-270 | Cut bids: losing money |
-| SP / NBH-OF-001 / Auto | 53.4% | 39.0% | $-156 | Cut bids: losing money |
-| SP / NBH-PT-003 / Phrase | 53.6% | 47.1% | $-128 | Cut bids: losing money |
+| SP / NBH-KT-002 / Phrase | 90.3% | 41.0% | $-591 | Cut bids: losing money |
+| SP / NBH-KT-001 / Phrase | 72.0% | 43.2% | $-420 | Cut bids: losing money |
+| SP / NBH-HM-003 / Phrase | 70.3% | 41.8% | $-301 | Cut bids: losing money |
+| SP / NBH-OF-001 / Auto | 52.3% | 39.0% | $-149 | Cut bids: losing money |
+| SP / NBH-PT-003 / Phrase | 54.9% | 47.1% | $-148 | Cut bids: losing money |
 <!-- KPI:END -->
 
 ![Dashboard](reports/dashboard.png)
