@@ -13,7 +13,7 @@ GitHub Actions runs the whole thing every morning, commits the new data, and ref
 ## Today's numbers
 
 <!-- KPI:START -->
-**Data through 2026-12-15** · last pipeline run 2026-12-16 07:01 UTC
+**Data through 2026-12-15** · last pipeline run 2026-12-16 22:14 UTC
 
 | Last 7 days | Value |
 |---|---|
