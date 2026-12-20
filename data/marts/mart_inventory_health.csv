@@ -1,13 +1,13 @@
 as_of_date,sku,title,fulfillable_qty,inbound_qty,inbound_eta,avg_daily_units_28d,days_of_cover,days_until_restock,days_out_of_stock_all_time,est_lost_revenue_all_time,status
-2026-12-18,NBH-PT-001,Dog Lick Mat (2 pk),20,1238,2026-12-19,38.6,0.5,1,15,6979.0,Stockout risk
-2026-12-18,NBH-PT-002,Cat Window Perch,60,398,2026-12-31,11.5,5.2,13,6,1839.0,Stockout risk
-2026-12-18,NBH-BT-002,"Satin Pillowcase (Queen, 2 pk)",161,974,2026-12-24,20.2,8.0,6,0,0.0,Healthy
-2026-12-18,NBH-BT-001,Jade Facial Roller & Gua Sha Set,256,1037,2027-01-06,29.0,8.8,19,14,6027.0,Stockout risk
-2026-12-18,NBH-KT-003,Glass Meal Prep Containers (10 pk),235,816,2026-12-29,22.9,10.2,11,1,642.0,Stockout risk
-2026-12-18,NBH-KT-001,Silicone Spatula Set (5 pc),686,0,,28.1,24.4,12,3,1369.0,Healthy
-2026-12-18,NBH-HM-003,Motion Sensor Closet Lights (4 pk),551,0,,20.4,27.0,16,0,0.0,Healthy
-2026-12-18,NBH-HM-002,Under-Bed Storage Bags (3 pk),463,0,,14.9,31.0,12,3,1014.0,Healthy
-2026-12-18,NBH-PT-003,Pet Hair Remover Roller,806,0,,25.0,32.2,12,0,0.0,Healthy
-2026-12-18,NBH-HM-001,Linen Throw Pillow Covers (2 pk),633,0,,19.2,33.0,10,11,4555.0,Healthy
-2026-12-18,NBH-KT-002,Bamboo Cutting Board (Large),550,0,,14.2,38.8,14,8,2830.0,Healthy
-2026-12-18,NBH-OF-001,Monitor Stand Riser with Drawer,564,0,,13.8,40.9,16,9,4015.0,Healthy
+2026-12-19,NBH-PT-002,Cat Window Perch,40,398,2026-12-31,11.9,3.4,12,6,1851.0,Stockout risk
+2026-12-19,NBH-BT-002,"Satin Pillowcase (Queen, 2 pk)",138,974,2026-12-24,20.4,6.8,5,0,0.0,Healthy
+2026-12-19,NBH-BT-001,Jade Facial Roller & Gua Sha Set,223,1037,2027-01-06,29.4,7.6,18,14,6038.0,Stockout risk
+2026-12-19,NBH-KT-003,Glass Meal Prep Containers (10 pk),205,816,2026-12-29,23.0,8.9,10,1,644.0,Stockout risk
+2026-12-19,NBH-KT-001,Silicone Spatula Set (5 pc),661,0,,28.4,23.2,12,3,1370.0,Healthy
+2026-12-19,NBH-HM-003,Motion Sensor Closet Lights (4 pk),530,0,,20.5,25.9,16,0,0.0,Healthy
+2026-12-19,NBH-HM-002,Under-Bed Storage Bags (3 pk),453,0,,15.0,30.3,12,3,1013.0,Healthy
+2026-12-19,NBH-PT-001,Dog Lick Mat (2 pk),1223,0,,39.0,31.3,10,15,6985.0,Healthy
+2026-12-19,NBH-HM-001,Linen Throw Pillow Covers (2 pk),611,0,,19.4,31.5,10,11,4563.0,Healthy
+2026-12-19,NBH-PT-003,Pet Hair Remover Roller,787,0,,24.9,31.7,12,0,0.0,Healthy
+2026-12-19,NBH-KT-002,Bamboo Cutting Board (Large),528,0,,14.6,36.1,14,8,2843.0,Healthy
+2026-12-19,NBH-OF-001,Monitor Stand Riser with Drawer,558,0,,13.7,40.8,16,9,4005.0,Healthy
