@@ -1,13 +1,13 @@
 as_of_date,sku,title,fulfillable_qty,inbound_qty,inbound_eta,avg_daily_units_28d,days_of_cover,days_until_restock,days_out_of_stock_all_time,est_lost_revenue_all_time,status
-2026-12-20,NBH-PT-002,Cat Window Perch,24,398,2026-12-31,11.9,2.0,11,6,1858.0,Stockout risk
-2026-12-20,NBH-BT-002,"Satin Pillowcase (Queen, 2 pk)",112,974,2026-12-24,20.5,5.5,4,0,0.0,Healthy
-2026-12-20,NBH-BT-001,Jade Facial Roller & Gua Sha Set,175,1037,2027-01-06,30.0,5.8,17,14,6068.0,Stockout risk
-2026-12-20,NBH-KT-003,Glass Meal Prep Containers (10 pk),182,816,2026-12-29,23.2,7.8,9,1,645.0,Stockout risk
-2026-12-20,NBH-KT-001,Silicone Spatula Set (5 pc),630,0,,28.6,22.0,12,3,1373.0,Healthy
-2026-12-20,NBH-HM-003,Motion Sensor Closet Lights (4 pk),513,0,,20.0,25.7,16,0,0.0,Healthy
-2026-12-20,NBH-HM-002,Under-Bed Storage Bags (3 pk),443,0,,15.0,29.5,12,3,1012.0,Healthy
-2026-12-20,NBH-PT-003,Pet Hair Remover Roller,755,0,,25.3,29.9,12,0,0.0,Healthy
-2026-12-20,NBH-HM-001,Linen Throw Pillow Covers (2 pk),589,0,,19.5,30.2,10,11,4572.0,Healthy
-2026-12-20,NBH-PT-001,Dog Lick Mat (2 pk),1185,0,,38.7,30.6,10,15,6993.0,Healthy
-2026-12-20,NBH-KT-002,Bamboo Cutting Board (Large),511,0,,14.8,34.6,14,8,2850.0,Healthy
-2026-12-20,NBH-OF-001,Monitor Stand Riser with Drawer,544,0,,13.9,39.1,16,9,4011.0,Healthy
+2026-12-21,NBH-PT-002,Cat Window Perch,7,398,2026-12-31,12.0,0.6,10,6,1866.0,Stockout risk
+2026-12-21,NBH-BT-002,"Satin Pillowcase (Queen, 2 pk)",83,974,2026-12-24,21.1,3.9,3,0,0.0,Healthy
+2026-12-21,NBH-BT-001,Jade Facial Roller & Gua Sha Set,149,1037,2027-01-06,30.1,4.9,16,14,6069.0,Stockout risk
+2026-12-21,NBH-KT-003,Glass Meal Prep Containers (10 pk),161,816,2026-12-29,23.5,6.9,8,1,645.0,Stockout risk
+2026-12-21,NBH-KT-001,Silicone Spatula Set (5 pc),603,0,,28.3,21.3,12,3,1374.0,Healthy
+2026-12-21,NBH-HM-003,Motion Sensor Closet Lights (4 pk),486,0,,19.9,24.4,16,0,0.0,Healthy
+2026-12-21,NBH-HM-001,Linen Throw Pillow Covers (2 pk),561,0,,20.3,27.7,10,11,4589.0,Healthy
+2026-12-21,NBH-PT-003,Pet Hair Remover Roller,726,0,,25.3,28.7,12,0,0.0,Healthy
+2026-12-21,NBH-HM-002,Under-Bed Storage Bags (3 pk),433,0,,14.9,29.1,12,3,1011.0,Healthy
+2026-12-21,NBH-PT-001,Dog Lick Mat (2 pk),1140,0,,39.2,29.1,10,15,7011.0,Healthy
+2026-12-21,NBH-KT-002,Bamboo Cutting Board (Large),494,0,,14.9,33.3,14,8,2857.0,Healthy
+2026-12-21,NBH-OF-001,Monitor Stand Riser with Drawer,527,0,,14.0,37.5,16,9,4022.0,Healthy
