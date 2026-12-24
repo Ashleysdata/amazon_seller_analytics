@@ -13,33 +13,33 @@ GitHub Actions runs the whole thing every morning, commits the new data, and ref
 ## Today's numbers
 
 <!-- KPI:START -->
-**Data through 2026-12-22** · last pipeline run 2026-12-23 19:59 UTC
+**Data through 2026-12-23** · last pipeline run 2026-12-24 20:01 UTC
 
 | Last 7 days | Value |
 |---|---|
-| Net sales | $45,346 (+2.0% vs prior 7 days) |
-| Orders | 1,330 |
-| ACoS (ad spend / ad sales) | 33.2% |
-| TACoS (ad spend / total sales) | 10.8% |
-| Contribution margin after ads | 31.4% |
+| Net sales | $45,979 (+1.2% vs prior 7 days) |
+| Orders | 1,352 |
+| ACoS (ad spend / ad sales) | 32.4% |
+| TACoS (ad spend / total sales) | 10.6% |
+| Contribution margin after ads | 31.6% |
 
 **Inventory alerts**
 
 | SKU | Product | On hand | Days of cover | Days until restock | Status |
 |---|---|---|---|---|---|
-| NBH-PT-002 | Cat Window Perch | 0 | 0.0 | 9 | OUT OF STOCK |
-| NBH-BT-001 | Jade Facial Roller & Gua Sha Set | 122 | 4.1 | 15 | Stockout risk |
-| NBH-KT-003 | Glass Meal Prep Containers (10 pk) | 130 | 5.4 | 7 | Stockout risk |
+| NBH-PT-002 | Cat Window Perch | 0 | 0.0 | 8 | OUT OF STOCK |
+| NBH-BT-001 | Jade Facial Roller & Gua Sha Set | 77 | 2.5 | 14 | Stockout risk |
+| NBH-KT-003 | Glass Meal Prep Containers (10 pk) | 104 | 4.3 | 6 | Stockout risk |
 
 **Campaigns losing money (last 30 days)** · 10 campaign(s) flagged to scale up
 
 | Campaign | ACoS | Break-even ACoS | Ad profit | Action |
 |---|---|---|---|---|
-| SP / NBH-KT-002 / Phrase | 76.4% | 41.0% | $-521 | Cut bids: losing money |
-| SP / NBH-KT-001 / Phrase | 75.5% | 43.2% | $-465 | Cut bids: losing money |
-| SP / NBH-HM-003 / Phrase | 58.3% | 41.8% | $-225 | Cut bids: losing money |
-| SP / NBH-OF-001 / Auto | 49.2% | 39.0% | $-123 | Cut bids: losing money |
-| SP / NBH-PT-003 / Phrase | 52.0% | 47.1% | $-105 | Cut bids: losing money |
+| SP / NBH-KT-002 / Phrase | 73.6% | 41.0% | $-509 | Cut bids: losing money |
+| SP / NBH-KT-001 / Phrase | 71.7% | 43.2% | $-422 | Cut bids: losing money |
+| SP / NBH-HM-003 / Phrase | 56.7% | 41.8% | $-210 | Cut bids: losing money |
+| SP / NBH-OF-001 / Auto | 50.2% | 39.0% | $-135 | Cut bids: losing money |
+| SP / NBH-PT-003 / Phrase | 52.3% | 47.1% | $-110 | Cut bids: losing money |
 <!-- KPI:END -->
 
 ![Dashboard](reports/dashboard.png)

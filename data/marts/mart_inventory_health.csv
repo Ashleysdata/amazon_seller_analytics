@@ -1,13 +1,13 @@
 as_of_date,sku,title,fulfillable_qty,inbound_qty,inbound_eta,avg_daily_units_28d,days_of_cover,days_until_restock,days_out_of_stock_all_time,est_lost_revenue_all_time,status
-2026-12-22,NBH-PT-002,Cat Window Perch,0,398,2026-12-31,12.1,0.0,9,7,2177.0,OUT OF STOCK
-2026-12-22,NBH-BT-002,"Satin Pillowcase (Queen, 2 pk)",64,974,2026-12-24,21.0,3.0,2,0,0.0,Healthy
-2026-12-22,NBH-BT-001,Jade Facial Roller & Gua Sha Set,122,1037,2027-01-06,30.0,4.1,15,14,6071.0,Stockout risk
-2026-12-22,NBH-KT-003,Glass Meal Prep Containers (10 pk),130,816,2026-12-29,23.9,5.4,7,1,648.0,Stockout risk
-2026-12-22,NBH-KT-001,Silicone Spatula Set (5 pc),581,0,,28.4,20.4,12,3,1374.0,Healthy
-2026-12-22,NBH-HM-003,Motion Sensor Closet Lights (4 pk),464,0,,19.8,23.5,16,0,0.0,Healthy
-2026-12-22,NBH-HM-001,Linen Throw Pillow Covers (2 pk),542,0,,20.2,26.8,10,11,4593.0,Healthy
-2026-12-22,NBH-PT-001,Dog Lick Mat (2 pk),1091,0,,39.2,27.8,10,15,7034.0,Healthy
-2026-12-22,NBH-PT-003,Pet Hair Remover Roller,706,0,,25.1,28.1,12,0,0.0,Healthy
-2026-12-22,NBH-HM-002,Under-Bed Storage Bags (3 pk),421,0,,14.6,28.8,12,3,1011.0,Healthy
-2026-12-22,NBH-KT-002,Bamboo Cutting Board (Large),483,0,,14.4,33.5,14,8,2856.0,Healthy
-2026-12-22,NBH-OF-001,Monitor Stand Riser with Drawer,507,0,,14.0,36.3,16,9,4040.0,Healthy
+2026-12-23,NBH-PT-002,Cat Window Perch,0,398,2026-12-31,12.1,0.0,8,8,2488.0,OUT OF STOCK
+2026-12-23,NBH-BT-002,"Satin Pillowcase (Queen, 2 pk)",37,974,2026-12-24,21.4,1.7,1,0,0.0,Healthy
+2026-12-23,NBH-BT-001,Jade Facial Roller & Gua Sha Set,77,1037,2027-01-06,30.6,2.5,14,14,6097.0,Stockout risk
+2026-12-23,NBH-KT-003,Glass Meal Prep Containers (10 pk),104,816,2026-12-29,24.1,4.3,6,1,649.0,Stockout risk
+2026-12-23,NBH-KT-001,Silicone Spatula Set (5 pc),546,0,,29.1,18.8,12,3,1377.0,Healthy
+2026-12-23,NBH-HM-003,Motion Sensor Closet Lights (4 pk),436,0,,20.1,21.6,16,0,0.0,Healthy
+2026-12-23,NBH-HM-001,Linen Throw Pillow Covers (2 pk),518,0,,20.4,25.4,10,11,4604.0,Healthy
+2026-12-23,NBH-PT-001,Dog Lick Mat (2 pk),1050,0,,39.5,26.6,10,15,7046.0,Healthy
+2026-12-23,NBH-PT-003,Pet Hair Remover Roller,678,0,,25.0,27.1,12,0,0.0,Healthy
+2026-12-23,NBH-HM-002,Under-Bed Storage Bags (3 pk),404,0,,14.6,27.7,12,3,1013.0,Healthy
+2026-12-23,NBH-KT-002,Bamboo Cutting Board (Large),460,0,,14.7,31.3,14,8,2870.0,Healthy
+2026-12-23,NBH-OF-001,Monitor Stand Riser with Drawer,492,0,,14.2,34.6,16,9,4047.0,Healthy
