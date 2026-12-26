@@ -1,13 +1,13 @@
 as_of_date,sku,title,fulfillable_qty,inbound_qty,inbound_eta,avg_daily_units_28d,days_of_cover,days_until_restock,days_out_of_stock_all_time,est_lost_revenue_all_time,status
-2026-12-24,NBH-PT-002,Cat Window Perch,0,398,2026-12-31,12.1,0.0,7,9,2799.0,OUT OF STOCK
-2026-12-24,NBH-BT-001,Jade Facial Roller & Gua Sha Set,45,1037,2027-01-06,31.0,1.5,13,14,6105.0,Stockout risk
-2026-12-24,NBH-KT-003,Glass Meal Prep Containers (10 pk),80,816,2026-12-29,23.9,3.3,5,1,650.0,Stockout risk
-2026-12-24,NBH-KT-001,Silicone Spatula Set (5 pc),520,0,,29.1,17.8,12,3,1378.0,Healthy
-2026-12-24,NBH-HM-003,Motion Sensor Closet Lights (4 pk),417,0,,19.9,20.9,16,0,0.0,Healthy
-2026-12-24,NBH-HM-001,Linen Throw Pillow Covers (2 pk),501,0,,20.2,24.8,10,11,4604.0,Healthy
-2026-12-24,NBH-PT-003,Pet Hair Remover Roller,642,0,,25.4,25.3,12,0,0.0,Healthy
-2026-12-24,NBH-PT-001,Dog Lick Mat (2 pk),1018,0,,39.3,25.9,10,15,7047.0,Healthy
-2026-12-24,NBH-HM-002,Under-Bed Storage Bags (3 pk),387,0,,14.8,26.2,12,3,1016.0,Healthy
-2026-12-24,NBH-KT-002,Bamboo Cutting Board (Large),442,0,,14.8,29.8,14,8,2878.0,Healthy
-2026-12-24,NBH-OF-001,Monitor Stand Riser with Drawer,471,0,,14.5,32.4,16,9,4066.0,Healthy
-2026-12-24,NBH-BT-002,"Satin Pillowcase (Queen, 2 pk)",989,0,,21.4,46.2,12,0,0.0,Healthy
+2026-12-25,NBH-PT-002,Cat Window Perch,0,398,2026-12-31,12.2,0.0,6,10,3110.0,OUT OF STOCK
+2026-12-25,NBH-BT-001,Jade Facial Roller & Gua Sha Set,10,1037,2027-01-06,31.3,0.3,12,14,6117.0,Stockout risk
+2026-12-25,NBH-KT-003,Glass Meal Prep Containers (10 pk),57,816,2026-12-29,23.8,2.4,4,1,651.0,Stockout risk
+2026-12-25,NBH-KT-001,Silicone Spatula Set (5 pc),496,0,,29.2,17.0,12,3,1379.0,Healthy
+2026-12-25,NBH-HM-003,Motion Sensor Closet Lights (4 pk),402,0,,19.6,20.5,16,0,0.0,Healthy
+2026-12-25,NBH-HM-001,Linen Throw Pillow Covers (2 pk),481,0,,20.2,23.8,10,11,4609.0,Healthy
+2026-12-25,NBH-PT-003,Pet Hair Remover Roller,616,0,,25.4,24.3,12,0,0.0,Healthy
+2026-12-25,NBH-PT-001,Dog Lick Mat (2 pk),984,0,,39.3,25.0,10,15,7050.0,Healthy
+2026-12-25,NBH-HM-002,Under-Bed Storage Bags (3 pk),373,0,,14.6,25.5,12,3,1016.0,Healthy
+2026-12-25,NBH-KT-002,Bamboo Cutting Board (Large),426,0,,15.1,28.2,14,8,2883.0,Healthy
+2026-12-25,NBH-OF-001,Monitor Stand Riser with Drawer,458,0,,14.5,31.6,16,9,4069.0,Healthy
+2026-12-25,NBH-BT-002,"Satin Pillowcase (Queen, 2 pk)",969,0,,21.6,44.9,12,0,0.0,Healthy
