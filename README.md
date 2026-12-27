@@ -13,33 +13,34 @@ GitHub Actions runs the whole thing every morning, commits the new data, and ref
 ## Today's numbers
 
 <!-- KPI:START -->
-**Data through 2026-12-25** · last pipeline run 2026-12-26 18:56 UTC
+**Data through 2026-12-26** · last pipeline run 2026-12-27 18:56 UTC
 
 | Last 7 days | Value |
 |---|---|
-| Net sales | $45,173 (-0.8% vs prior 7 days) |
-| Orders | 1,327 |
-| ACoS (ad spend / ad sales) | 32.6% |
-| TACoS (ad spend / total sales) | 10.6% |
+| Net sales | $44,074 (-2.7% vs prior 7 days) |
+| Orders | 1,295 |
+| ACoS (ad spend / ad sales) | 32.7% |
+| TACoS (ad spend / total sales) | 10.7% |
 | Contribution margin after ads | 31.6% |
 
 **Inventory alerts**
 
 | SKU | Product | On hand | Days of cover | Days until restock | Status |
 |---|---|---|---|---|---|
-| NBH-PT-002 | Cat Window Perch | 0 | 0.0 | 6 | OUT OF STOCK |
-| NBH-BT-001 | Jade Facial Roller & Gua Sha Set | 10 | 0.3 | 12 | Stockout risk |
-| NBH-KT-003 | Glass Meal Prep Containers (10 pk) | 57 | 2.4 | 4 | Stockout risk |
+| NBH-BT-001 | Jade Facial Roller & Gua Sha Set | 0 | 0.0 | 11 | OUT OF STOCK |
+| NBH-PT-002 | Cat Window Perch | 0 | 0.0 | 5 | OUT OF STOCK |
+| NBH-KT-003 | Glass Meal Prep Containers (10 pk) | 40 | 1.7 | 3 | Stockout risk |
+| NBH-HM-003 | Motion Sensor Closet Lights (4 pk) | 384 | 19.7 | 22 | Stockout risk |
 
-**Campaigns losing money (last 30 days)** · 9 campaign(s) flagged to scale up
+**Campaigns losing money (last 30 days)** · 8 campaign(s) flagged to scale up
 
 | Campaign | ACoS | Break-even ACoS | Ad profit | Action |
 |---|---|---|---|---|
-| SP / NBH-KT-002 / Phrase | 75.0% | 41.0% | $-530 | Cut bids: losing money |
-| SP / NBH-KT-001 / Phrase | 71.1% | 43.2% | $-417 | Cut bids: losing money |
-| SP / NBH-HM-003 / Phrase | 56.0% | 41.8% | $-206 | Cut bids: losing money |
-| SP / NBH-PT-003 / Phrase | 53.9% | 47.1% | $-141 | Cut bids: losing money |
-| SP / NBH-OF-001 / Auto | 46.4% | 39.0% | $-98 | Cut bids: losing money |
+| SP / NBH-KT-002 / Phrase | 72.1% | 41.0% | $-504 | Cut bids: losing money |
+| SP / NBH-KT-001 / Phrase | 70.9% | 43.2% | $-421 | Cut bids: losing money |
+| SP / NBH-HM-003 / Phrase | 54.4% | 41.8% | $-188 | Cut bids: losing money |
+| SP / NBH-PT-003 / Phrase | 54.0% | 47.1% | $-142 | Cut bids: losing money |
+| SP / NBH-BT-002 / Phrase | 49.9% | 43.9% | $-75 | Cut bids: losing money |
 <!-- KPI:END -->
 
 ![Dashboard](reports/dashboard.png)
