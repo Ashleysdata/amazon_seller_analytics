@@ -1,13 +1,13 @@
 as_of_date,sku,title,fulfillable_qty,inbound_qty,inbound_eta,avg_daily_units_28d,days_of_cover,days_until_restock,days_out_of_stock_all_time,est_lost_revenue_all_time,status
-2026-12-28,NBH-KT-003,Glass Meal Prep Containers (10 pk),0,816,2026-12-29,23.9,0.0,1,2,1302.0,OUT OF STOCK
-2026-12-28,NBH-BT-001,Jade Facial Roller & Gua Sha Set,0,1037,2027-01-06,31.1,0.0,9,17,7428.0,OUT OF STOCK
-2026-12-28,NBH-PT-002,Cat Window Perch,0,398,2026-12-31,12.4,0.0,3,13,4043.0,OUT OF STOCK
-2026-12-28,NBH-KT-001,Silicone Spatula Set (5 pc),402,0,,28.8,14.0,12,3,1386.0,Healthy
-2026-12-28,NBH-HM-003,Motion Sensor Closet Lights (4 pk),339,812,2027-01-17,19.8,17.2,20,0,0.0,Stockout risk
-2026-12-28,NBH-PT-003,Pet Hair Remover Roller,506,0,,26.7,18.9,12,0,0.0,Healthy
-2026-12-28,NBH-HM-001,Linen Throw Pillow Covers (2 pk),419,0,,20.3,20.7,10,11,4626.0,Healthy
-2026-12-28,NBH-PT-001,Dog Lick Mat (2 pk),866,0,,39.5,21.9,10,15,7080.0,Healthy
-2026-12-28,NBH-HM-002,Under-Bed Storage Bags (3 pk),330,0,,14.2,23.2,12,3,1019.0,Healthy
-2026-12-28,NBH-KT-002,Bamboo Cutting Board (Large),379,0,,15.1,25.0,14,8,2897.0,Healthy
-2026-12-28,NBH-OF-001,Monitor Stand Riser with Drawer,404,0,,15.0,26.9,16,9,4108.0,Healthy
-2026-12-28,NBH-BT-002,"Satin Pillowcase (Queen, 2 pk)",899,0,,21.8,41.3,12,0,0.0,Healthy
+2026-12-29,NBH-BT-001,Jade Facial Roller & Gua Sha Set,0,1037,2027-01-06,31.3,0.0,8,18,7865.0,OUT OF STOCK
+2026-12-29,NBH-PT-002,Cat Window Perch,0,398,2026-12-31,12.5,0.0,2,14,4354.0,OUT OF STOCK
+2026-12-29,NBH-KT-001,Silicone Spatula Set (5 pc),361,0,,29.2,12.4,12,3,1392.0,Healthy
+2026-12-29,NBH-HM-003,Motion Sensor Closet Lights (4 pk),320,812,2027-01-17,19.8,16.2,19,0,0.0,Stockout risk
+2026-12-29,NBH-PT-003,Pet Hair Remover Roller,487,0,,26.5,18.4,12,0,0.0,Healthy
+2026-12-29,NBH-HM-001,Linen Throw Pillow Covers (2 pk),388,0,,20.7,18.8,10,11,4647.0,Healthy
+2026-12-29,NBH-PT-001,Dog Lick Mat (2 pk),821,0,,39.9,20.6,10,15,7096.0,Healthy
+2026-12-29,NBH-HM-002,Under-Bed Storage Bags (3 pk),314,0,,14.4,21.8,12,3,1021.0,Healthy
+2026-12-29,NBH-KT-002,Bamboo Cutting Board (Large),365,0,,15.3,23.8,14,8,2899.0,Healthy
+2026-12-29,NBH-OF-001,Monitor Stand Riser with Drawer,390,0,,15.0,26.1,16,9,4112.0,Healthy
+2026-12-29,NBH-KT-003,Glass Meal Prep Containers (10 pk),788,0,,23.8,33.1,14,2,1305.0,Healthy
+2026-12-29,NBH-BT-002,"Satin Pillowcase (Queen, 2 pk)",880,0,,21.5,40.9,12,0,0.0,Healthy
