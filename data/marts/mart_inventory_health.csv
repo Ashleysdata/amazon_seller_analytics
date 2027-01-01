@@ -1,13 +1,13 @@
 as_of_date,sku,title,fulfillable_qty,inbound_qty,inbound_eta,avg_daily_units_28d,days_of_cover,days_until_restock,days_out_of_stock_all_time,est_lost_revenue_all_time,status
-2026-12-30,NBH-BT-001,Jade Facial Roller & Gua Sha Set,0,1037,2027-01-06,31.7,0.0,7,19,8302.0,OUT OF STOCK
-2026-12-30,NBH-PT-002,Cat Window Perch,0,398,2026-12-31,12.5,0.0,1,15,4665.0,OUT OF STOCK
-2026-12-30,NBH-KT-001,Silicone Spatula Set (5 pc),342,928,2027-01-17,29.3,11.7,18,3,1391.0,Stockout risk
-2026-12-30,NBH-HM-003,Motion Sensor Closet Lights (4 pk),294,812,2027-01-17,19.9,14.8,18,0,0.0,Stockout risk
-2026-12-30,NBH-PT-003,Pet Hair Remover Roller,451,0,,27.0,16.7,12,0,0.0,Healthy
-2026-12-30,NBH-HM-001,Linen Throw Pillow Covers (2 pk),371,0,,20.5,18.1,10,11,4647.0,Healthy
-2026-12-30,NBH-PT-001,Dog Lick Mat (2 pk),779,0,,39.8,19.6,10,15,7109.0,Healthy
-2026-12-30,NBH-HM-002,Under-Bed Storage Bags (3 pk),299,0,,14.5,20.7,12,3,1022.0,Healthy
-2026-12-30,NBH-KT-002,Bamboo Cutting Board (Large),342,0,,15.7,21.8,14,8,2913.0,Healthy
-2026-12-30,NBH-OF-001,Monitor Stand Riser with Drawer,378,0,,15.1,25.1,16,9,4114.0,Healthy
-2026-12-30,NBH-KT-003,Glass Meal Prep Containers (10 pk),764,0,,23.9,32.0,14,2,1307.0,Healthy
-2026-12-30,NBH-BT-002,"Satin Pillowcase (Queen, 2 pk)",852,0,,21.7,39.3,12,0,0.0,Healthy
+2026-12-31,NBH-BT-001,Jade Facial Roller & Gua Sha Set,0,1037,2027-01-06,31.3,0.0,6,20,8739.0,OUT OF STOCK
+2026-12-31,NBH-KT-001,Silicone Spatula Set (5 pc),315,928,2027-01-17,29.3,10.7,17,3,1392.0,Stockout risk
+2026-12-31,NBH-HM-003,Motion Sensor Closet Lights (4 pk),277,812,2027-01-17,19.8,14.0,17,0,0.0,Stockout risk
+2026-12-31,NBH-PT-003,Pet Hair Remover Roller,428,0,,27.1,15.8,12,0,0.0,Healthy
+2026-12-31,NBH-HM-001,Linen Throw Pillow Covers (2 pk),349,0,,20.5,17.0,10,11,4654.0,Healthy
+2026-12-31,NBH-PT-001,Dog Lick Mat (2 pk),738,0,,40.1,18.4,10,15,7120.0,Healthy
+2026-12-31,NBH-HM-002,Under-Bed Storage Bags (3 pk),285,0,,14.4,19.8,12,3,1023.0,Healthy
+2026-12-31,NBH-KT-002,Bamboo Cutting Board (Large),322,0,,16.1,20.0,14,8,2923.0,Healthy
+2026-12-31,NBH-OF-001,Monitor Stand Riser with Drawer,365,0,,15.0,24.4,16,9,4116.0,Healthy
+2026-12-31,NBH-KT-003,Glass Meal Prep Containers (10 pk),736,0,,24.2,30.4,14,2,1311.0,Healthy
+2026-12-31,NBH-PT-002,Cat Window Perch,390,0,,12.3,31.8,15,15,4661.0,Healthy
+2026-12-31,NBH-BT-002,"Satin Pillowcase (Queen, 2 pk)",825,0,,22.0,37.6,12,0,0.0,Healthy
